@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Airplane fast track icon -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,26 L61,43 L79,45 L66,58 L69,76 L54,68 L39,76 L42,58 L29,45 L47,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,36 C38,36 50,28 62,28 C70,28 76,32 76,32 L68,38 C68,38 64,35 59,35 C52,35 44,40 44,40 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,54 L84,54 L84,58 L24,58 Z" />
+</vector>

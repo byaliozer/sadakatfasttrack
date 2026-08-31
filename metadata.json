@@ -1,0 +1,6 @@
+{
+  "name": "PlazaFlow",
+  "description": "Plaza Puan Sadakat Programı ve Plaza Fast Track Hızlı Geçiş Sistemi Entegre Mobil Uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
